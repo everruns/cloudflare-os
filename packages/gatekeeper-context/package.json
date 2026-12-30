@@ -22,7 +22,7 @@
     "capnweb-validate": "0.2.1",
     "isomorphic-git": "^1.40.0",
     "yaml": "^2.9.0",
-    "zod": "^4.4.3"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@cloudflare/kumo": "^2.9.0",
@@ -50,10 +50,10 @@
     "tailwindcss": "^4.3.3",
     "terser": "^5.49.0",
     "typescript": "^5.9.3",
-    "vite": "^7.3.6",
+    "vite": "^7.3.8",
     "vite-plugin-singlefile": "^2.3.3",
     "vite-tsconfig-paths": "^6.1.1",
-    "vitest": "^3.2.7",
+    "vitest": "^4.1.12",
     "wrangler": "^4.115.0"
   }
 }
