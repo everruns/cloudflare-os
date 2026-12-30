@@ -1,6 +1,12 @@
 // Type-checks the tests too. Separate from `tsconfig.json` so `build` keeps emitting only `src`.
 {
   "extends": "./tsconfig.json",
-  "compilerOptions": { "noEmit": true, "declaration": false },
+  "compilerOptions": {
+    "noEmit": true,
+    "declaration": false,
+    // Tests import node:* modules (node:sqlite, node:fs); vitest 4 no longer
+    // pulls @types/node in to make those resolve, so name it explicitly.
+    "types": ["@cloudflare/workers-types", "node"]
+  },
   "include": ["src", "__tests__"]
 }
